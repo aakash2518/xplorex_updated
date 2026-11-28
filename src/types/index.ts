@@ -8,6 +8,12 @@ export interface Trip {
   type?: string;
 }
 
+export interface ItineraryDay {
+  day: number;
+  title: string;
+  desc: string;
+}
+
 export interface Destination {
   slug: string;
   name: string;
@@ -17,6 +23,7 @@ export interface Destination {
   img: string;
   intro: string[];
   highlights?: { heading: string; items: string[] }[];
+  itinerary?: ItineraryDay[];
   packages: Trip[];
   region: string;
   featured?: boolean;

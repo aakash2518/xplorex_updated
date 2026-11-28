@@ -14,6 +14,7 @@ import {
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDestination, destinations } from "@/data/destinations";
+import { getItinerary } from "@/data/itineraries";
 import { CONTACT_INFO } from "@/constants/theme";
 
 // ─── Gallery images per destination (fallback to main img) ────────────────────
@@ -43,26 +44,6 @@ function getGallery(slug: string, mainImg: string): string[] {
     "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&q=80&w=1200",
   ];
 }
-
-// ─── Itinerary data per destination ───────────────────────────────────────────
-const ITINERARY: Record<string, { day: number; title: string; desc: string }[]> = {
-  kashmir: [
-    { day: 1, title: "Arrival in Srinagar — Houseboat Stay", desc: "Land at Sheikh Ul-Alam International Airport. Transfer to your iconic Dal Lake houseboat. Evening shikara ride as the sun sets over the Himalayas. Welcome dinner on the lake." },
-    { day: 2, title: "Gulmarg — Gondola Ride & Snow Fun", desc: "Drive to Gulmarg (2,650m), the 'Meadow of Flowers'. Board Asia's highest Gondola ride for panoramic views of Nanga Parbat. Snow activities, local Kehwa tea." },
-    { day: 3, title: "Pahalgam — Valley of Shepherds", desc: "Scenic drive through Saffron fields to Pahalgam (2,100m). Visit Betaab Valley and Aru Valley. Optional horse-riding through pine forests." },
-    { day: 4, title: "Sonamarg & Local Sightseeing", desc: "Explore Sonamarg, the 'Meadow of Gold'. Trek to Thajiwas Glacier (optional). Return via Sindh Valley. Evening at leisure in Srinagar's old city." },
-    { day: 5, title: "Srinagar City Tour", desc: "Visit the Mughal Gardens — Nishat Bagh, Shalimar Bagh, Chashme Shahi. Explore Hazratbal Shrine, Shankaracharya Temple. Shopping at Lal Chowk." },
-    { day: 6, title: "Departure", desc: "Morning leisurely breakfast on the houseboat. Transfer to Srinagar Airport for your onward journey. Carry unforgettable memories of Kashmir." },
-  ],
-};
-
-const DEFAULT_ITINERARY = (name: string) => [
-  { day: 1, title: `Arrival in ${name}`, desc: `Welcome to ${name}! Transfer to your hotel. Evening orientation walk. Welcome dinner with local cuisine.` },
-  { day: 2, title: "Day Excursion & Sightseeing", desc: `Full-day guided sightseeing covering the top landmarks of ${name}. Lunch at a local restaurant, photography stops.` },
-  { day: 3, title: "Adventure & Local Culture", desc: "Immerse yourself in the local culture. Visit markets, try regional food, enjoy an optional adventure activity." },
-  { day: 4, title: "Leisure Day & Hidden Gems", desc: "Free morning to explore at your own pace. Afternoon guided visit to lesser-known, off-beat spots." },
-  { day: 5, title: "Departure", desc: `Check-out after breakfast. Transfer to the airport. Fond farewell — see you on the next adventure!` },
-];
 
 // ─── Inclusions / Exclusions ──────────────────────────────────────────────────
 const INCLUSIONS = [
@@ -255,7 +236,7 @@ export default function DestinationDetail() {
   }
 
   const gallery = getGallery(slug, dest.img);
-  const itinerary = ITINERARY[slug] ?? DEFAULT_ITINERARY(dest.name);
+  const itinerary = dest.itinerary ?? getItinerary(slug, dest.name);
   const similar = destinations.filter((d) => d.slug !== slug && d.region === dest.region).slice(0, 6);
   const regionPath = dest.region === "India" ? "/india-trips" : "/international-trips";
   const regionLabel = dest.region === "India" ? "India Trips" : "International Trips";

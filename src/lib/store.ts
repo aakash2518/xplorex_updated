@@ -6,8 +6,6 @@
 import { destinations as defaultDestinations, type Destination, type Trip } from "@/data/destinations";
 import { blogs as defaultBlogs, type BlogPost } from "@/data/blogs";
 
-
-
 // ─── Site Settings ────────────────────────────────────────────────────────────
 export type SiteSettings = {
   companyName: string;
@@ -52,7 +50,17 @@ function write<T>(key: string, value: T): void {
 
 // ─── Destinations ─────────────────────────────────────────────────────────────
 export function getDestinations(): Destination[] {
-  return read<Destination[]>(KEYS.destinations, defaultDestinations);
+  const list = read<Destination[]>(KEYS.destinations, defaultDestinations);
+  // Ensure itinerary is always populated from defaultDestinations if missing in cached storage
+  return list.map((dest) => {
+    if (!dest.itinerary || dest.itinerary.length === 0) {
+      const match = defaultDestinations.find((d) => d.slug === dest.slug);
+      if (match?.itinerary) {
+        return { ...dest, itinerary: match.itinerary };
+      }
+    }
+    return dest;
+  });
 }
 
 export function saveDestinations(data: Destination[]): void {

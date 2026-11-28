@@ -1,3 +1,5 @@
+import { DESTINATION_ITINERARIES, getItinerary } from "./itineraries";
+
 export type Trip = {
   title: string;
   duration: string;
@@ -6,6 +8,12 @@ export type Trip = {
   img?: string;
   category?: string; // Group, Private, Honeymoon, Adventure, etc.
   type?: string; // Regular, Luxury, Budget
+};
+
+export type ItineraryDay = {
+  day: number;
+  title: string;
+  desc: string;
 };
 
 export type Destination = {
@@ -17,6 +25,7 @@ export type Destination = {
   img: string;
   intro: string[];
   highlights?: { heading: string; items: string[] }[];
+  itinerary?: ItineraryDay[];
   packages: Trip[];
   region: string; // India, International
   tags?: string[];
@@ -522,6 +531,11 @@ export const destinations: Destination[] = [
   }
 
 ];
+
+// Automatically populate each destination with its day-wise itinerary from old website
+destinations.forEach((d) => {
+  d.itinerary = getItinerary(d.slug, d.name);
+});
 
 export const getDestination = (slug: string) =>
   destinations.find((d) => d.slug === slug.toLowerCase());
