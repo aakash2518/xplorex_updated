@@ -59,7 +59,12 @@ export const destinations: Destination[] = [
     tags: ["Southeast Asia"],
     visaStatus: "Visa on Arrival",
     flag: "🇮🇩",
-    packages: [{ title: "Best of Bali Group Tour", duration: "9 Days", price: "₹65,000", description: "Romantic and adventurous escape.", img: "/assets/dest-bali.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Best of Bali Group Tour", duration: "9 Days", price: "₹65,000", description: "Ubud, Gili Islands, Nusa Penida and Kuta adventure.", category: "Group", type: "Regular" },
+      { title: "7 Days Amazing Bali: Culture & Nusa Penida", duration: "7 Days", price: "₹42,000", description: "Kintamani Volcano, Bali Swing, Gates of Heaven, and Nusa Penida.", category: "Group", type: "Regular" },
+      { title: "Exciting Bali 5 Days with Jungle Swing", duration: "5 Days", price: "₹28,000", description: "Tanjung Benoa water sports, Uluwatu sunset & Kecak Fire Dance.", category: "Honeymoon", type: "Budget" },
+      { title: "Romantic Bali Private Pool Villa Escape", duration: "6 Days", price: "₹52,000", description: "Private villa with pool, couple spa, candlelit dinner & sunset cruise.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "dubai",
@@ -78,7 +83,13 @@ export const destinations: Destination[] = [
     tags: ["Middle East"],
     visaStatus: "E-Visa",
     flag: "🇦🇪",
-    packages: [{ title: "Dubai Luxury Experience", duration: "6 Days", price: "₹1,10,000", description: "Premium Dubai tour.", img: "/assets/dest-dubai.jpg", category: "Luxury", type: "Premium" }],
+    packages: [
+      { title: "Dubai Luxury Experience", duration: "6 Days", price: "₹1,10,000", description: "Premium 5-star Dubai tour with Burj Khalifa and luxury desert safari.", category: "Luxury", type: "Premium" },
+      { title: "Dazzling Dubai Tour With Desert Safari", duration: "5 Days", price: "₹38,000", description: "Marina Dhow Cruise, Dubai City Tour, Burj Khalifa & Evening Desert Safari.", category: "Group", type: "Regular" },
+      { title: "Dubai Trip with Abu Dhabi & Ferrari World", duration: "7 Days", price: "₹62,000", description: "Museum of the Future, Miracle Garden, Abu Dhabi Grand Mosque & Ferrari World.", category: "Family", type: "Regular" },
+      { title: "Best of Dubai Budget Explorer", duration: "5 Days", price: "₹32,000", description: "City tour, desert safari, Gold Souk shopping & Marina cruise.", category: "Group", type: "Budget" },
+      { title: "Dubai Honeymoon Special with Limousine Ride", duration: "6 Days", price: "₹75,000", description: "Luxury stretch limo city ride, private yacht cruise & VIP desert camp.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "thailand",
@@ -97,7 +108,12 @@ export const destinations: Destination[] = [
     tags: ["Southeast Asia"],
     visaStatus: "Visa-Free",
     flag: "🇹🇭",
-    packages: [{ title: "Phuket & Krabi Beach Escape", duration: "6 Days", price: "₹32,000", description: "Island hopping tour.", img: "/assets/dest-thailand.jpg", category: "Group", type: "Budget" }],
+    packages: [
+      { title: "Phuket & Krabi Beach Escape", duration: "6 Days", price: "₹32,000", description: "Krabi 4 Island tour, Phuket, Phi Phi Islands & James Bond Island.", category: "Group", type: "Budget" },
+      { title: "Exclusive Bangkok & Pattaya Tour", duration: "5 Days", price: "₹28,000", description: "Coral Island speedboat, Alcazar Cabaret, Golden Buddha & Safari World.", category: "Group", type: "Regular" },
+      { title: "Fantastic 10 Days Grand Thailand Tour", duration: "10 Days", price: "₹65,000", description: "Phuket, Krabi, Pattaya, and Bangkok complete combo adventure.", category: "Group", type: "Premium" },
+      { title: "Romantic Phuket & Koh Samui Honeymoon", duration: "7 Days", price: "₹58,000", description: "Luxury sea-view resort, island hopping & private sunset cruise.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "vietnam",
@@ -116,7 +132,11 @@ export const destinations: Destination[] = [
     tags: ["Southeast Asia"],
     visaStatus: "E-Visa",
     flag: "🇻🇳",
-    packages: [{ title: "Vietnam Highlights", duration: "7 Days", price: "₹45,000", description: "Hanoi to Ho Chi Minh City.", img: "/assets/dest-vietnam.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Vietnam Highlights: Hanoi, Da Nang & Saigon", duration: "7 Days", price: "₹45,000", description: "Halong Bay luxury cruise, Ba Na Hills Golden Hands Bridge & Cu Chi Tunnels.", category: "Group", type: "Regular" },
+      { title: "5 Days Vietnam: Hanoi's Charm & Da Nang's Shores", duration: "5 Days", price: "₹36,000", description: "Old Quarter cyclo tour, Halong Bay day cruise & Ba Na Hills.", category: "Group", type: "Budget" },
+      { title: "8 Nights 9 Days Grand Vietnam with Phu Quoc Island", duration: "9 Days", price: "₹68,000", description: "Hanoi, Da Nang, tropical beaches of Phu Quoc Island & Ho Chi Minh City.", category: "Group", type: "Premium" },
+    ],
   },
   {
     slug: "georgia",
@@ -138,7 +158,11 @@ export const destinations: Destination[] = [
     tags: ["Central Asia"],
     visaStatus: "E-Visa",
     flag: "🇬🇪",
-    packages: [{ title: "Tbilisi & Beyond", duration: "6 Days", price: "₹55,000", description: "Cultural tour of Georgia.", img: "/assets/dest-georgia.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Tbilisi & Beyond: 6 Days Georgia Tour", duration: "6 Days", price: "₹55,000", description: "Tbilisi Old Town, Mtskheta UNESCO, Kazbegi Gergeti Trinity Church & Kakheti wine.", category: "Group", type: "Regular" },
+      { title: "Best of Tbilisi & Batumi Black Sea Coast", duration: "7 Days", price: "₹65,000", description: "Tbilisi, Kazbegi, Batumi seaside promenade, Prometheus Cave & Martvili Canyon.", category: "Group", type: "Regular" },
+      { title: "8 Days Georgia: Tbilisi, Kazbegi & Telavi Wine Tour", duration: "8 Days", price: "₹74,000", description: "Uplistsikhe rock-hewn town, Gori, and Kakheti royal wine estates.", category: "Group", type: "Premium" },
+    ],
   },
   {
     slug: "sri-lanka",
@@ -157,7 +181,12 @@ export const destinations: Destination[] = [
     tags: ["Asia-Pacific"],
     visaStatus: "E-Visa",
     flag: "🇱🇰",
-    packages: [{ title: "Classic Sri Lanka", duration: "8 Days", price: "₹35,000", description: "Complete island tour.", img: "/assets/dest-srilanka.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Classic Sri Lanka Island Tour", duration: "8 Days", price: "₹35,000", description: "Colombo, Pinnawala elephants, Kandy Temple of Tooth, Nuwara Eliya tea & Bentota.", category: "Group", type: "Regular" },
+      { title: "Romantic Sri Lanka Honeymoon Special", duration: "6 Days", price: "₹38,000", description: "Scenic hill train to Ella, Little Adam's Peak, Galle Fort & beach resort.", category: "Honeymoon", type: "Regular" },
+      { title: "Sri Lanka Wildlife & Beach Safari", duration: "7 Days", price: "₹44,000", description: "Yala leopard safari, Mirissa whale watching & Sigiriya Rock Fortress.", category: "Adventure", type: "Regular" },
+      { title: "Quick Sri Lanka Weekend Getaway", duration: "4 Days", price: "₹26,000", description: "Colombo city tour, shopping, Bentota watersports & Madu river boat safari.", category: "Group", type: "Budget" },
+    ],
   },
   {
     slug: "japan",
@@ -176,7 +205,11 @@ export const destinations: Destination[] = [
     tags: ["Asia-Pacific"],
     visaStatus: "E-Visa",
     flag: "🇯🇵",
-    packages: [{ title: "Tokyo & Kyoto Explorer", duration: "7 Days", price: "₹1,20,000", description: "The best of Japan.", img: "/assets/dest-japan.png", category: "Group", type: "Luxury" }],
+    packages: [
+      { title: "Tokyo & Kyoto Explorer", duration: "7 Days", price: "₹1,20,000", description: "Tokyo Senso-ji, Mount Fuji, Bullet Train, Kyoto Fushimi Inari & Golden Pavilion.", category: "Group", type: "Luxury" },
+      { title: "Grand Japan: Tokyo, Kyoto, Osaka & Hiroshima", duration: "10 Days", price: "₹1,85,000", description: "Complete Japan rail expedition with Nara deer park and Osaka Castle.", category: "Group", type: "Premium" },
+      { title: "Cherry Blossom & Mountain Onsen Retreat", duration: "6 Days", price: "₹1,35,000", description: "Hakone hot spring ryokan stay, Lake Ashi cruise & Kyoto bamboo grove.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "europe",
@@ -195,7 +228,18 @@ export const destinations: Destination[] = [
     tags: ["Europe"],
     visaStatus: "Schengen Visa",
     flag: "🇪🇺",
-    packages: [{ title: "Paris, Swiss & Italy", duration: "10 Days", price: "₹1,85,000", description: "Most popular European combo.", img: "/assets/dest-europe.png", category: "Group", type: "Luxury" }],
+    packages: [
+      { title: "Paris, Swiss & Italy Trio", duration: "10 Days", price: "₹1,85,000", description: "Eiffel Tower summit, Mt. Titlis cable car, Venice gondola ride & Rome Colosseum.", category: "Group", type: "Luxury" },
+      { title: "Scenic Switzerland & French Riviera", duration: "8 Days", price: "₹1,65,000", description: "Interlaken, Jungfraujoch Top of Europe, Nice, Monaco & Cannes.", category: "Honeymoon", type: "Luxury" },
+      { title: "Central Europe Heritage: Vienna, Prague & Budapest", duration: "8 Days", price: "₹1,45,000", description: "Imperial palaces, Danube river cruise, Charles Bridge & thermal baths.", category: "Group", type: "Regular" },
+      { title: "Best of Spain & Portugal", duration: "9 Days", price: "₹1,55,000", description: "Madrid Royal Palace, Barcelona Sagrada Familia, Lisbon & Sintra castles.", category: "Group", type: "Regular" },
+      { title: "Amsterdam, Brussels & Paris City Lights", duration: "7 Days", price: "₹1,35,000", description: "Canal cruises, Keukenhof tulip gardens, Grand Place & Louvre museum.", category: "Group", type: "Regular" },
+      { title: "Scandinavian Wonders & Fjords", duration: "8 Days", price: "₹1,95,000", description: "Copenhagen, Oslo, Bergen fjord cruise & Stockholm royal palaces.", category: "Group", type: "Premium" },
+      { title: "Romantic Italy: Rome, Florence, Venice & Amalfi", duration: "9 Days", price: "₹1,75,000", description: "Tuscan vineyards, Pisa Leaning Tower, Capri island & Amalfi Coast cliffs.", category: "Honeymoon", type: "Luxury" },
+      { title: "London & Scotland Highlands Special", duration: "8 Days", price: "₹1,68,000", description: "London Eye, Buckingham Palace, Edinburgh Castle & Loch Ness boat ride.", category: "Group", type: "Regular" },
+      { title: "Eastern Europe Budget Explorer", duration: "7 Days", price: "₹1,15,000", description: "Prague, Krakow, Bratislava & Vienna historic quarters.", category: "Group", type: "Budget" },
+      { title: "Grand 15 Days All of Europe Panorama", duration: "15 Days", price: "₹2,60,000", description: "The ultimate grand tour across 6 European countries with luxury coach.", category: "Group", type: "Luxury" },
+    ],
   },
   
   // Indian Destinations
@@ -215,7 +259,13 @@ export const destinations: Destination[] = [
     ],
     tags: ["Himalaya","Mountains"],
     bestTime: "Mar-Oct",
-    packages: [{ title: "Srinagar & Gulmarg Special", duration: "6 Days", price: "₹25,000", description: "Complete Kashmir experience.", img: "/assets/trip-kashmir.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Srinagar & Gulmarg Special", duration: "6 Days", price: "₹25,000", description: "Dal Lake houseboat, Gulmarg Gondola, Pahalgam saffron valleys & Sonamarg.", category: "Group", type: "Regular" },
+      { title: "Enchanting Kashmir Couple Special", duration: "5 Days", price: "₹22,000", description: "Mughal Gardens, romantic Shikara ride, Gulmarg snow activities & Pahalgam.", category: "Honeymoon", type: "Regular" },
+      { title: "Kashmir Paradise: Srinagar, Pahalgam & Doodhpathri", duration: "6 Days", price: "₹27,000", description: "Off-beat alpine meadows of Doodhpathri, Aru Valley & Betaab Valley.", category: "Family", type: "Regular" },
+      { title: "Gurez Valley & Off-beat Kashmir Expedition", duration: "7 Days", price: "₹32,000", description: "Pristine Kishanganga river, Habba Khatoon peak & virgin Himalayan valleys.", category: "Adventure", type: "Regular" },
+      { title: "Quick Kashmir 4 Days Highlights", duration: "4 Days", price: "₹19,000", description: "Dal Lake luxury houseboat, Gulmarg cable car & Srinagar old city shopping.", category: "Group", type: "Budget" },
+    ],
   },
   {
     slug: "kerala",
@@ -233,7 +283,12 @@ export const destinations: Destination[] = [
     ],
     tags: ["Beach","Heritage"],
     bestTime: "Sep-Mar",
-    packages: [{ title: "Munnar & Alleppey Houseboat", duration: "6 Days", price: "₹23,000", description: "Essential Kerala.", img: "/assets/dest-kerala.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Munnar & Alleppey Houseboat", duration: "6 Days", price: "₹23,000", description: "Cochin waterfalls, Munnar tea estates, Thekkady spice plantations & backwater cruise.", category: "Group", type: "Regular" },
+      { title: "Classic 5 Days Kerala Tour Package", duration: "5 Days", price: "₹19,000", description: "Cheeyappara waterfalls, Mattupetty dam, Periyar Lake & luxury houseboat.", category: "Group", type: "Budget" },
+      { title: "Romantic Kerala Honeymoon with Treehouse Stay", duration: "6 Days", price: "₹28,000", description: "Private treehouse amidst tea gardens, candlelit dinner & houseboat cruise.", category: "Honeymoon", type: "Luxury" },
+      { title: "Wayanad & Kozhikode Rainforest Retreat", duration: "5 Days", price: "₹21,000", description: "Edakkal caves, Banasura Sagar dam, Chembra peak heart lake & Malabar cuisine.", category: "Adventure", type: "Regular" },
+    ],
   },
   {
     slug: "andaman",
@@ -251,7 +306,12 @@ export const destinations: Destination[] = [
     ],
     tags: ["Beach","Adventure"],
     bestTime: "Oct-May",
-    packages: [{ title: "Havelock & Neil Island", duration: "6 Days", price: "₹33,000", description: "Island hopping tour.", img: "/assets/dest-andaman.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Havelock & Neil Island Explorer", duration: "6 Days", price: "₹33,000", description: "Port Blair Cellular Jail, Havelock Radhanagar Beach, Elephant Beach & Neil Island.", category: "Group", type: "Regular" },
+      { title: "Top Selling Andaman Standard Package", duration: "5 Days", price: "₹26,000", description: "Port Blair, luxury ferry to Havelock, Elephant Beach snorkeling & Radhanagar sunset.", category: "Group", type: "Budget" },
+      { title: "Andaman Great Escape Honeymoon Special", duration: "7 Days", price: "₹42,000", description: "Ross Island, North Bay coral reef, beachfront resort stay & couple photoshoot.", category: "Honeymoon", type: "Luxury" },
+      { title: "Andaman Scuba Diving & Island Adventure", duration: "6 Days", price: "₹38,000", description: "Certified PADI discovery scuba dive, sea walk, jet ski & speed boat tours.", category: "Adventure", type: "Regular" },
+    ],
   },
   {
     slug: "rajasthan",
@@ -269,7 +329,13 @@ export const destinations: Destination[] = [
     ],
     tags: ["Desert","Heritage"],
     bestTime: "Oct-Mar",
-    packages: [{ title: "Jaipur, Jodhpur & Udaipur", duration: "8 Days", price: "₹28,000", description: "Royal heritage tour.", img: "/assets/dest-rajasthan.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Jaipur, Jodhpur & Udaipur Heritage", duration: "8 Days", price: "₹28,000", description: "Amer Fort, Mehrangarh Fort, Lake Pichola sunset boat ride & Ranakpur temples.", category: "Group", type: "Regular" },
+      { title: "Golden Triangle Royal Tour: Delhi, Agra & Jaipur", duration: "6 Days", price: "₹22,000", description: "Taj Mahal, Agra Fort, Hawa Mahal, City Palace & Chokhi Dhani ethnic resort.", category: "Group", type: "Regular" },
+      { title: "Desert Kingdom: Jodhpur, Jaisalmer & Bikaner", duration: "7 Days", price: "₹26,000", description: "Sam sand dunes camel safari, desert camp folk dance, Golden Fort & havelis.", category: "Adventure", type: "Regular" },
+      { title: "Royal Udaipur & Mount Abu Hill Retreat", duration: "5 Days", price: "₹20,000", description: "City Palace, Saheliyon Ki Bari, Dilwara Jain temples & Nakki Lake.", category: "Honeymoon", type: "Budget" },
+      { title: "Grand Rajasthan 10 Days Palace Expedition", duration: "10 Days", price: "₹36,000", description: "Comprehensive royal tour covering Jaipur, Pushkar, Jodhpur, Jaisalmer & Udaipur.", category: "Group", type: "Premium" },
+    ],
   },
   {
     slug: "switzerland",
@@ -288,7 +354,12 @@ export const destinations: Destination[] = [
     tags: ["Europe"],
     visaStatus: "Schengen Visa",
     flag: "🇨🇭",
-    packages: [{ title: "Swiss Alps & Lakes", duration: "7 Days", price: "₹1,95,000", description: "The ultimate Swiss experience.", img: "/assets/dest-switzerland.png", category: "Group", type: "Luxury" }],
+    packages: [
+      { title: "Swiss Alps & Lakes Classic", duration: "7 Days", price: "₹1,95,000", description: "Zurich, Lucerne Chapel Bridge, Mt. Titlis Rotair & Interlaken Lake Brienz.", category: "Group", type: "Luxury" },
+      { title: "Top of Europe Jungfraujoch & Lauterbrunnen", duration: "6 Days", price: "₹1,80,000", description: "Grindelwald Eiger Express, Jungfraujoch summit & Valley of 72 Waterfalls.", category: "Group", type: "Luxury" },
+      { title: "Zermatt Matterhorn & Glacier Express Panorama", duration: "8 Days", price: "₹2,25,000", description: "Panoramic mountain railways, car-free Zermatt village & Gornergrat view.", category: "Honeymoon", type: "Luxury" },
+      { title: "Swiss Scenic Train Highlights", duration: "5 Days", price: "₹1,65,000", description: "GoldenPass scenic line, Lake Geneva Montreux, Chillon Castle & Zurich.", category: "Group", type: "Regular" },
+    ],
   },
   {
     slug: "australia",
@@ -307,7 +378,13 @@ export const destinations: Destination[] = [
     tags: ["Asia-Pacific"],
     visaStatus: "E-Visa",
     flag: "🇦🇺",
-    packages: [{ title: "Sydney & Gold Coast", duration: "8 Days", price: "₹2,10,000", description: "Best of Australia.", img: "/assets/dest-australia.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Sydney & Gold Coast Highlights", duration: "8 Days", price: "₹2,10,000", description: "Sydney Opera House, Blue Mountains, Surfers Paradise & Movie World theme park.", category: "Group", type: "Regular" },
+      { title: "Melbourne, Great Ocean Road & Sydney", duration: "8 Days", price: "₹2,15,000", description: "Twelve Apostles coastal drive, Phillip Island penguin parade & Sydney Harbour.", category: "Group", type: "Regular" },
+      { title: "Cairns Great Barrier Reef & Tropical Rainforest", duration: "7 Days", price: "₹2,05,000", description: "Outer barrier reef catamaran cruise, Kuranda scenic railway & snorkel adventure.", category: "Adventure", type: "Regular" },
+      { title: "Complete Australia Trio: Sydney, Cairns & Melbourne", duration: "10 Days", price: "₹2,65,000", description: "Comprehensive Aussie adventure with coral reefs, kangaroos and world cities.", category: "Group", type: "Premium" },
+      { title: "Romantic Australia Honeymoon & Whitsundays", duration: "9 Days", price: "₹2,45,000", description: "Whitehaven Beach helicopter flight, luxury island resort & sunset harbour cruise.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "turkey",
@@ -326,7 +403,12 @@ export const destinations: Destination[] = [
     tags: ["Middle East"],
     visaStatus: "E-Visa",
     flag: "🇹🇷",
-    packages: [{ title: "Cappadocia & Istanbul", duration: "7 Days", price: "₹85,000", description: "Magical Turkish journey.", img: "/assets/dest-turkey.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Cappadocia & Istanbul Classic", duration: "7 Days", price: "₹85,000", description: "Hagia Sophia, Blue Mosque, Grand Bazaar, Cappadocia cave hotel & fairy chimneys.", category: "Group", type: "Regular" },
+      { title: "Best of Turkey with Antalya & Pamukkale", duration: "9 Days", price: "₹98,000", description: "Hot air balloon flight, Pamukkale thermal travertines & Antalya old town boat ride.", category: "Group", type: "Regular" },
+      { title: "Aegean Coast & Ephesus Ancient Ruins", duration: "8 Days", price: "₹92,000", description: "Kusadasi, Temple of Artemis, UNESCO Ephesus amphitheatre & Bodrum beaches.", category: "Group", type: "Regular" },
+      { title: "Romantic Turkey Cave & Mediterranean Honeymoon", duration: "8 Days", price: "₹1,15,000", description: "Luxury cave suite in Goreme, private hot air balloon & Bosphorus sunset yacht.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "kazakhstan",
@@ -345,7 +427,11 @@ export const destinations: Destination[] = [
     tags: ["Central Asia"],
     visaStatus: "Visa-Free",
     flag: "🇰🇿",
-    packages: [{ title: "Almaty City Break", duration: "5 Days", price: "₹45,000", description: "The modern face of Kazakhstan.", img: "/assets/dest-kazakhstan.jpg", category: "Group", type: "Budget" }],
+    packages: [
+      { title: "Almaty City Break & Shymbulak Ski Resort", duration: "5 Days", price: "₹45,000", description: "Panfilov Park, Zenkov Cathedral, Kok Tobe cable car & Shymbulak mountains.", category: "Group", type: "Budget" },
+      { title: "Lakes of Kazakhstan: Kaindy, Kolsai & Charyn Canyon", duration: "6 Days", price: "₹52,000", description: "Submerged forest of Kaindy Lake, turquoise Kolsai Lake & Charyn Grand Canyon.", category: "Adventure", type: "Regular" },
+      { title: "Best of Almaty & Astana Modern Capitals", duration: "7 Days", price: "₹64,000", description: "Futuristic Astana architecture, Baiterek tower, Almaty green bazaar & Issyk Lake.", category: "Group", type: "Regular" },
+    ],
   },
   {
     slug: "uttarakhand",
@@ -363,7 +449,16 @@ export const destinations: Destination[] = [
     ],
     tags: ["Himalaya","Mountains"],
     bestTime: "Mar-Jun",
-    packages: [{ title: "Rishikesh & Mussoorie Special", duration: "5 Days", price: "₹15,000", description: "Adventure and peace.", img: "/assets/dest-uttarakhand.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Rishikesh & Mussoorie Special", duration: "5 Days", price: "₹15,000", description: "Ganga Aarti, white water river rafting, Kempty Falls & Lal Tibba Landour.", category: "Group", type: "Regular" },
+      { title: "Nainital, Kausani & Corbett Wildlife Safari", duration: "6 Days", price: "₹18,000", description: "Naini Lake boating, Himalayan snow view, and Jim Corbett tiger jeep safari.", category: "Family", type: "Regular" },
+      { title: "Chardham Yatra: Yamunotri, Gangotri, Kedarnath & Badrinath", duration: "10 Days", price: "₹32,000", description: "Holy spiritual Himalayan pilgrimage circuit with scenic mountain passes.", category: "Spiritual", type: "Regular" },
+      { title: "Do Dham: Kedarnath & Badrinath Divine Tour", duration: "6 Days", price: "₹22,000", description: "Kedarnath temple helicopter/trek, Guptkashi, Chopta & Badrinath.", category: "Spiritual", type: "Regular" },
+      { title: "Auli Skiing & Valley of Flowers Trek", duration: "6 Days", price: "₹21,000", description: "Auli ropeway, panoramic Nanda Devi views, Gorson Bugyal & alpine meadows.", category: "Adventure", type: "Regular" },
+      { title: "Chopta Tungnath & Chandrashila Peak Trek", duration: "5 Days", price: "₹14,000", description: "World's highest Shiva temple (Tungnath) and 360-degree Himalayan summit.", category: "Adventure", type: "Budget" },
+      { title: "Mussoorie, Dhanaulti & Kanatal Serenity", duration: "4 Days", price: "₹12,000", description: "Eco-park pine woods, apple orchards, mountain camps & adventure activities.", category: "Group", type: "Budget" },
+      { title: "Romantic Ranikhet & Kausani Hills Escape", duration: "5 Days", price: "₹16,000", description: "Tranquil pine forests, tea estates, Gandhi Ashram & Trishul peak sunsets.", category: "Honeymoon", type: "Regular" },
+    ],
   },
   {
     slug: "arunachal-pradesh",
@@ -381,7 +476,11 @@ export const destinations: Destination[] = [
     ],
     tags: ["Northeast","Mountains"],
     bestTime: "Oct-Apr",
-    packages: [{ title: "Tawang & Ziro Valley", duration: "8 Days", price: "₹32,000", description: "Northeast adventure.", img: "/assets/dest-arunachal.png", category: "Adventure", type: "Regular" }],
+    packages: [
+      { title: "Tawang & Ziro Valley Expedition", duration: "8 Days", price: "₹32,000", description: "Sela Pass, 400-year-old Tawang Monastery, Bum La Pass & Madhuri Lake.", category: "Adventure", type: "Regular" },
+      { title: "Dirang, Tawang & Bomdila Highlights", duration: "7 Days", price: "₹28,000", description: "Jaswant Garh memorial, Nuranang waterfalls, Tipi orchidarium & Dirang Dzong.", category: "Group", type: "Regular" },
+      { title: "Ziro Valley Apatani Cultural Tour", duration: "5 Days", price: "₹24,000", description: "Unique tribal tattoo culture, bamboo groves, pine hills & fish-cum-paddy farms.", category: "Group", type: "Regular" },
+    ],
   },
   {
     slug: "nagaland",
@@ -399,7 +498,10 @@ export const destinations: Destination[] = [
     ],
     tags: ["Northeast","Heritage"],
     bestTime: "Oct-May",
-    packages: [{ title: "Hornbill Festival Tour", duration: "6 Days", price: "₹28,000", description: "Cultural extravaganza.", img: "/assets/dest-nagaland.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Hornbill Festival Cultural Extravaganza", duration: "6 Days", price: "₹28,000", description: "Kisama Heritage Village, all 17 Naga tribes dance, folk music & night bazaar.", category: "Group", type: "Regular" },
+      { title: "Dzukou Valley Trek & Khonoma Green Village", duration: "5 Days", price: "₹25,000", description: "Trek through the emerald Dzukou lilies and stay at India's first green eco-village.", category: "Adventure", type: "Regular" },
+    ],
   },
   {
     slug: "himachal-pradesh",
@@ -417,7 +519,12 @@ export const destinations: Destination[] = [
     ],
     tags: ["Himalaya","Mountains"],
     bestTime: "Mar-Jun",
-    packages: [{ title: "Manali & Shimla Explorer", duration: "7 Days", price: "₹22,000", description: "Popular hill stations.", img: "/assets/dest-himachal-new.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Manali & Shimla Explorer", duration: "7 Days", price: "₹22,000", description: "Kufri snow park, Mall Road, Solang Valley paragliding & Atal Tunnel to Sissu.", category: "Group", type: "Regular" },
+      { title: "Dharamshala, Dalhousie & Khajjiar ('Mini Switzerland')", duration: "6 Days", price: "₹20,000", description: "Dalai Lama Temple in McLeodGanj, Bhagsu falls, Khajjiar pine meadows & Kalatop.", category: "Family", type: "Regular" },
+      { title: "Kasol, Tosh & Kheerganga Trek", duration: "5 Days", price: "₹16,000", description: "Parvati Valley cafes, Manikaran hot springs, pinewoods & natural sulphur bath.", category: "Adventure", type: "Budget" },
+      { title: "Jibhi, Tirthan Valley & Great Himalayan National Park", duration: "5 Days", price: "₹18,000", description: "Serolsar Lake trek, Jalori Pass, Chehni Kothi wooden tower & trout fishing.", category: "Group", type: "Regular" },
+    ],
   },
   {
     slug: "ladakh",
@@ -435,7 +542,14 @@ export const destinations: Destination[] = [
     ],
     tags: ["Himalaya","Desert"],
     bestTime: "May-Sep",
-    packages: [{ title: "Leh, Nubra & Pangong", duration: "7 Days", price: "₹28,000", description: "Classic Ladakh itinerary.", img: "/assets/dest-ladakh.png", category: "Adventure", type: "Regular" }],
+    packages: [
+      { title: "Leh, Nubra & Pangong Lake Classic", duration: "7 Days", price: "₹28,000", description: "Khardung La Pass, Hunder sand dunes, double-humped camel & Pangong Lake camp.", category: "Adventure", type: "Regular" },
+      { title: "Ladakh Sham Valley & Monastery Circuit", duration: "6 Days", price: "₹25,000", description: "Magnetic Hill, Indus-Zanskar Sangam, Hall of Fame, Thiksey & Shey Palace.", category: "Group", type: "Regular" },
+      { title: "Tso Moriri & High Altitude Lakes Expedition", duration: "8 Days", price: "₹34,000", description: "Remote Changthang nomadic plains, Tso Moriri lake, Chumathang hot springs & Leh.", category: "Adventure", type: "Regular" },
+      { title: "Zanskar Valley Hidden Kingdom Expedition", duration: "9 Days", price: "₹38,000", description: "Padum, Phuktal cliff monastery, Shinku La pass & wild mountain rivers.", category: "Adventure", type: "Premium" },
+      { title: "Ladakh Bike Trip: Manali to Leh Highway", duration: "9 Days", price: "₹35,000", description: "Ride high mountain passes: Rohtang, Baralacha La, Tanglang La & Khardung La.", category: "Adventure", type: "Regular" },
+      { title: "Quick Leh & Pangong Lake Getaway", duration: "5 Days", price: "₹22,000", description: "Acclimatization, Shanti Stupa, local market, Chang La pass & Pangong day trip.", category: "Group", type: "Budget" },
+    ],
   },
   {
     slug: "spiti",
@@ -453,7 +567,11 @@ export const destinations: Destination[] = [
     ],
     tags: ["Himalaya","Desert"],
     bestTime: "May-Oct",
-    packages: [{ title: "Spiti Valley Expedition", duration: "9 Days", price: "₹25,000", description: "Epic road trip.", img: "/assets/dest-spiti.png", category: "Adventure", type: "Regular" }],
+    packages: [
+      { title: "Spiti Valley Complete Circuit Expedition", duration: "9 Days", price: "₹25,000", description: "Kinnaur, Kalpa Kinner Kailash, Nako Lake, Tabo, Dhankar, Kaza, Key & Chandratal.", category: "Adventure", type: "Regular" },
+      { title: "Highest Villages & Monasteries: Key, Kibber & Hikkim", duration: "7 Days", price: "₹22,000", description: "Post a letter from the world's highest post office, Chicham Bridge & Langza Buddha.", category: "Adventure", type: "Regular" },
+      { title: "Spiti Winter White Expedition", duration: "8 Days", price: "₹29,000", description: "Snow leopard spotting trail, frozen waterfalls and surreal winter landscapes.", category: "Adventure", type: "Premium" },
+    ],
   },
   {
     slug: "meghalaya",
@@ -471,7 +589,12 @@ export const destinations: Destination[] = [
     ],
     tags: ["Northeast","Mountains"],
     bestTime: "Oct-Jun",
-    packages: [{ title: "Cherrapunji & Shillong", duration: "6 Days", price: "₹22,000", description: "Wettest place on earth.", img: "/assets/dest-meghalaya.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Cherrapunji, Shillong & Dawki Highlights", duration: "6 Days", price: "₹22,000", description: "Nohkalikai Falls, Mawsmai Cave, crystal clear Umngot river boating & Police Bazar.", category: "Group", type: "Regular" },
+      { title: "Double Decker Living Root Bridge & Rainbow Falls Trek", duration: "5 Days", price: "₹19,000", description: "3,000-step rainforest trek to Nongriat, natural pools & Mawlynnong clean village.", category: "Adventure", type: "Regular" },
+      { title: "Meghalaya Offbeat: Shnongpdeng & Krang Shuri Waterfalls", duration: "6 Days", price: "₹24,000", description: "Cliff jumping, scuba in Umngot river, Jowai turquoise cascades & bamboo bridges.", category: "Adventure", type: "Regular" },
+      { title: "Guwahati & Meghalaya Complete Combo", duration: "7 Days", price: "₹26,000", description: "Kamakhya temple, Umiam lake, Elephant Falls, Cherrapunji gorges & Dawki border.", category: "Family", type: "Regular" },
+    ],
   },
   {
     slug: "sikkim",
@@ -489,7 +612,12 @@ export const destinations: Destination[] = [
     ],
     tags: ["Northeast","Himalaya"],
     bestTime: "Mar-May",
-    packages: [{ title: "Gangtok & North Sikkim", duration: "6 Days", price: "₹24,000", description: "Complete Sikkim tour.", img: "/assets/dest-sikkim.png", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Gangtok & North Sikkim (Lachen, Lachung & Yumthang)", duration: "6 Days", price: "₹24,000", description: "Tsomgo Lake, Gurudongmar Lake at 17,800 ft, Valley of Flowers & Zero Point.", category: "Group", type: "Regular" },
+      { title: "Pelling, Ravangla & Gangtok Himalayan Panorama", duration: "6 Days", price: "₹22,000", description: "Skywalk Pelling, Kanchenjunga waterfalls, Buddha Park Ravangla & MG Marg.", category: "Family", type: "Regular" },
+      { title: "Best of Sikkim & Darjeeling Combo", duration: "7 Days", price: "₹27,000", description: "Tiger Hill sunrise over Mt. Kanchenjunga, Darjeeling Toy Train, tea gardens & Gangtok.", category: "Group", type: "Regular" },
+      { title: "Quick Gangtok & Tsomgo Lake Break", duration: "4 Days", price: "₹16,000", description: "MG Marg evening stroll, Rumtek Monastery, ropeway cable car & Tsomgo glacial lake.", category: "Group", type: "Budget" },
+    ],
   },
   {
     slug: "maldives",
@@ -508,7 +636,11 @@ export const destinations: Destination[] = [
     tags: ["Asia-Pacific"],
     visaStatus: "Visa on Arrival",
     flag: "🇲🇻",
-    packages: [{ title: "Overwater Villa Experience", duration: "5 Days", price: "₹1,25,000", description: "Ultimate romance.", img: "/assets/dest-maldives.jpg", category: "Honeymoon", type: "Luxury" }],
+    packages: [
+      { title: "Overwater Villa Luxury Experience", duration: "5 Days", price: "₹1,25,000", description: "Private water villa with lagoon steps, all-inclusive dining & sunset cruise.", category: "Honeymoon", type: "Luxury" },
+      { title: "Beachfront Semi-Detached Villa Retreat", duration: "4 Days", price: "₹85,000", description: "Speedboat transfers, coral reef snorkeling trip, white sand beaches & spa.", category: "Group", type: "Regular" },
+      { title: "Maldives Honeymoon with Floating Breakfast & Candlelight Dinner", duration: "5 Days", price: "₹1,45,000", description: "Signature floating breakfast in private plunge pool & starlit beach dinner.", category: "Honeymoon", type: "Luxury" },
+    ],
   },
   {
     slug: "singapore",
@@ -527,7 +659,11 @@ export const destinations: Destination[] = [
     tags: ["Southeast Asia"],
     visaStatus: "E-Visa",
     flag: "🇸🇬",
-    packages: [{ title: "Singapore City & Sentosa", duration: "5 Days", price: "₹55,000", description: "Complete city tour.", img: "/assets/dest-singapore.jpg", category: "Group", type: "Regular" }],
+    packages: [
+      { title: "Singapore City & Sentosa Island Tour", duration: "5 Days", price: "₹55,000", description: "Night Safari, Sentosa Cable Car, Madame Tussauds, Wings of Time & Marina Bay Sands.", category: "Group", type: "Regular" },
+      { title: "Fun-Filled Singapore & Malaysia Combo", duration: "6 Days", price: "₹68,000", description: "Universal Studios, coach to Kuala Lumpur, Batu Caves & Genting Highlands.", category: "Family", type: "Regular" },
+      { title: "Fully Loaded Singapore & Malaysia with Sunway Lagoon", duration: "8 Days", price: "₹82,000", description: "Night Safari, Gardens by the Bay, Universal Studios, KL Tower & Sunway Lagoon waterpark.", category: "Group", type: "Premium" },
+    ],
   }
 
 ];

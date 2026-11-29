@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { useParams, useRouter } from "next/navigation";
+import { useParams, useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
@@ -221,12 +221,25 @@ const TABS = ["Overview", "Itinerary", "Inclusions", "Packages"];
 export default function DestinationDetail() {
   const params = useParams();
   const router = useRouter();
+  const searchParams = useSearchParams();
   const slug = params.slug as string;
   const dest = getDestination(slug);
 
+  const initialTab = searchParams.get("tab");
+  const validInitialTab = initialTab && TABS.some(t => t.toLowerCase() === initialTab.toLowerCase())
+    ? TABS.find(t => t.toLowerCase() === initialTab.toLowerCase())!
+    : "Overview";
+
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
-  const [activeTab, setActiveTab] = useState("Overview");
+  const [activeTab, setActiveTab] = useState(validInitialTab);
   const sidebarRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const tabParam = searchParams.get("tab");
+    if (tabParam && TABS.some(t => t.toLowerCase() === tabParam.toLowerCase())) {
+      setActiveTab(TABS.find(t => t.toLowerCase() === tabParam.toLowerCase())!);
+    }
+  }, [searchParams]);
 
   useEffect(() => { window.scrollTo({ top: 0, behavior: "instant" as ScrollBehavior }); }, [slug]);
 
@@ -395,13 +408,20 @@ export default function DestinationDetail() {
                       {[
                         { icon: Calendar, label: "Best Time", val: dest.bestTime ?? "Year-round" },
                         { icon: Wallet, label: "Starting", val: dest.from },
-                        { icon: Users, label: "Packages", val: `${dest.trips} options` },
+                        { icon: Users, label: "Packages", val: `${dest.trips} options`, onClick: () => setActiveTab("Packages") },
                         { icon: MapPin, label: "Region", val: dest.region },
                       ].map((f) => (
-                        <div key={f.label} className="bg-white border border-primary/8 rounded-2xl p-3.5 text-center shadow-sm">
+                        <div
+                          key={f.label}
+                          onClick={f.onClick}
+                          className={`bg-white border border-primary/8 rounded-2xl p-3.5 text-center shadow-sm ${f.onClick ? "cursor-pointer active:scale-95 transition-transform border-accent/30" : ""}`}
+                        >
                           <f.icon className="w-5 h-5 text-accent mx-auto mb-1.5" />
                           <div className="text-[10px] font-bold uppercase tracking-wider text-primary/40 mb-0.5">{f.label}</div>
-                          <div className="font-bold text-primary text-sm">{f.val}</div>
+                          <div className="font-bold text-primary text-sm flex items-center justify-center gap-1">
+                            {f.val}
+                            {f.onClick && <ArrowRight className="w-3 h-3 text-accent" />}
+                          </div>
                         </div>
                       ))}
                     </div>
@@ -515,18 +535,25 @@ export default function DestinationDetail() {
                 <div className="p-5 space-y-4">
                   {[
                     { icon: Calendar, label: "Best Time to Visit", val: dest.bestTime ?? "Year-round" },
-                    { icon: Clock,    label: "Duration Options",   val: `${dest.trips} packages available` },
+                    { icon: Clock,    label: "Duration Options",   val: `${dest.trips} packages available`, onClick: () => setActiveTab("Packages") },
                     { icon: Wallet,   label: "Starting Price",     val: dest.from },
                     { icon: MapPin,   label: "Region",             val: dest.region },
                     ...(dest.visaInfo ? [{ icon: Globe2, label: "Visa Info", val: dest.visaInfo }] : []),
                   ].map((f) => (
-                    <div key={f.label} className="flex items-center gap-3">
+                    <div
+                      key={f.label}
+                      onClick={f.onClick}
+                      className={`flex items-center gap-3 ${f.onClick ? "cursor-pointer hover:bg-primary/5 p-2 rounded-xl transition-colors" : ""}`}
+                    >
                       <div className="w-9 h-9 rounded-xl bg-primary/8 grid place-items-center shrink-0">
                         <f.icon className="w-4 h-4 text-accent" />
                       </div>
                       <div>
                         <div className="text-[10px] uppercase tracking-wider text-primary/35 font-bold">{f.label}</div>
-                        <div className="font-bold text-primary text-sm">{f.val}</div>
+                        <div className="font-bold text-primary text-sm flex items-center gap-1.5">
+                          {f.val}
+                          {f.onClick && <ArrowRight className="w-3.5 h-3.5 text-accent" />}
+                        </div>
                       </div>
                     </div>
                   ))}

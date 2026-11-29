@@ -51,15 +51,21 @@ function write<T>(key: string, value: T): void {
 // ─── Destinations ─────────────────────────────────────────────────────────────
 export function getDestinations(): Destination[] {
   const list = read<Destination[]>(KEYS.destinations, defaultDestinations);
-  // Ensure itinerary is always populated from defaultDestinations if missing in cached storage
+  // Ensure itinerary and updated packages are always populated from defaultDestinations
   return list.map((dest) => {
-    if (!dest.itinerary || dest.itinerary.length === 0) {
-      const match = defaultDestinations.find((d) => d.slug === dest.slug);
+    const match = defaultDestinations.find((d) => d.slug === dest.slug);
+    let updated = { ...dest };
+    if (!updated.itinerary || updated.itinerary.length === 0) {
       if (match?.itinerary) {
-        return { ...dest, itinerary: match.itinerary };
+        updated.itinerary = match.itinerary;
       }
     }
-    return dest;
+    // If cached packages array has only 1 package while default has more, update packages
+    if (match && (!updated.packages || updated.packages.length < match.packages.length)) {
+      updated.packages = match.packages;
+      updated.trips = match.trips;
+    }
+    return updated;
   });
 }
 
