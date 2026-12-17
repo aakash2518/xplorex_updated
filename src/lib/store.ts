@@ -54,7 +54,7 @@ export function getDestinations(): Destination[] {
   // Ensure itinerary and updated packages are always populated from defaultDestinations
   return list.map((dest) => {
     const match = defaultDestinations.find((d) => d.slug === dest.slug);
-    let updated = { ...dest };
+    const updated = { ...dest };
     if (!updated.itinerary || updated.itinerary.length === 0) {
       if (match?.itinerary) {
         updated.itinerary = match.itinerary;
